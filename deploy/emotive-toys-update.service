@@ -1,0 +1,8 @@
+[Unit]
+Description=Publish emotive.toys from GitHub main
+After=network-online.target
+[Service]
+Type=oneshot
+User=emotive-toys-deploy
+StateDirectory=emotive-toys
+ExecStart=/usr/local/lib/emotive-toys/update-site.sh
