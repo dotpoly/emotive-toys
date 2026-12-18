@@ -1,0 +1,5 @@
+# emotive.toys
+
+emotive.toys is a pre-product research studio for warm artificial companions. It explores privacy, legibility, repair, and non-extractive companionship; it is not therapy or a generally available product.
+
+Constellation context: https://cartheur.com/pages/constellation/
